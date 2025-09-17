@@ -1,4 +1,4 @@
-# Antes de iniciar -- Correções no código atual
+# Antes de iniciar - Correções no código atual
 
 ## 1. Atualizar o ID do recurso
 
